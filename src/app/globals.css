@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+@theme inline {
+  --color-forest: #1b4324;
+  --color-forest-deep: #13311a;
+  --color-forest-mid: #275a32;
+  --color-cream: #f7f8f0;
+  --color-cream-soft: #eef3e6;
+  --color-card: #fcfdf9;
+  --color-gold: #c59b38;
+  --color-gold-light: #e5c97b;
+  --color-leaf-border: #d8e2ce;
+  --color-ink: #1b281d;
+  --color-ink-muted: #4c5d4e;
+
+  --font-serif: "Playfair Display", "Noto Sans Tamil", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", "Noto Sans Tamil", system-ui, sans-serif;
+  --font-tamil: "Noto Sans Tamil", system-ui, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-cream);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+}
+
+.pamphlet-bg {
+  background: radial-gradient(circle at top left, #eef4e6 0%, #f7f8f0 45%, #eef3e6 100%);
+}
+
+.pamphlet-card {
+  background-color: var(--color-card);
+  border: 1px solid var(--color-leaf-border);
+  box-shadow: 0 8px 24px -6px rgba(27, 67, 36, 0.08);
+  transition: transform 0.2s ease, box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.pamphlet-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 14px 30px -8px rgba(27, 67, 36, 0.14);
+  border-color: #bfd0ae;
+}

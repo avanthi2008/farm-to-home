@@ -1,0 +1,249 @@
+{
+  "meta": {
+    "homeTitle": "Farm to Home Enterprises | Banana Leaf Supplier in Theni",
+    "homeDescription": "Trusted banana leaf supplier in Theni offering banana leaf plates, meals leaf, and Single Side Banana Leaf for catering, weddings, functions, and hotels.",
+    "productsTitle": "Products | Banana Leaf Plates, Meals Leaf & Single Side Banana Leaf",
+    "productsDescription": "Explore Round (5\" to 13\"), Square (10\"), and Rectangle (17x11\") banana leaf plates, 20\" meals leaf, and Single Side Banana Leaf from Farm to Home Enterprises in Theni.",
+    "wholesaleTitle": "Banana Leaf Wholesale & Bulk Orders | Farm to Home Enterprises",
+    "wholesaleDescription": "Banana leaf wholesale supply in Theni for hotels, catering, weddings, and functions. Contact Farm to Home Enterprises for bulk orders on WhatsApp.",
+    "aboutTitle": "About Us | Farm to Home Enterprises — Banana Leaf Supplier in Theni",
+    "aboutDescription": "Learn about Farm to Home Enterprises in Jakkampatty, Aundipatty, Theni District — supplying natural, eco-friendly, chemical-free banana leaf plates, meals leaf, and Single Side Banana Leaf.",
+    "galleryTitle": "Gallery | Banana Leaf Plates & Single Side Banana Leaf Showcase",
+    "galleryDescription": "View photos of our Round, Square, and Rectangle banana leaf plates, 20\" meals leaf, Single Side Banana Leaf, and official catalogue.",
+    "contactTitle": "Contact Us | Farm to Home Enterprises, Theni District",
+    "contactDescription": "Contact Farm to Home Enterprises at Rajlakshmi Complex, Theni Main Road, Jakkampatty, Aundipatty, Theni District, Tamil Nadu. Call or WhatsApp 7639443344 (9:00 AM to 6:00 PM).",
+    "cartTitle": "Order Cart | Farm to Home Enterprises",
+    "cartDescription": "Review your selected banana leaf plates, meals leaf, and Single Side Banana Leaf items and send your enquiry directly on WhatsApp."
+  },
+  "nav": {
+    "home": "Home",
+    "products": "Products",
+    "wholesale": "Wholesale",
+    "about": "About",
+    "gallery": "Gallery",
+    "contact": "Contact",
+    "cart": "Cart",
+    "languageLabel": "தமிழ்",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu"
+  },
+  "breadcrumbs": {
+    "home": "Home",
+    "products": "Products",
+    "wholesale": "Wholesale",
+    "about": "About",
+    "gallery": "Gallery",
+    "contact": "Contact",
+    "cart": "Cart"
+  },
+  "home": {
+    "heroEyebrow": "FRESH FROM THE FARM",
+    "heroTitle": "Fresh Banana Leaves for Every Occasion",
+    "heroSubtitle": "Premium Banana Leaf Plates, Meals Leaf & Single Side Banana Leaf",
+    "heroClaims": "Natural • Eco-friendly • Chemical free • Sustainable",
+    "shopNowBtn": "Shop Now",
+    "whatsappOrderBtn": "Order on WhatsApp",
+    "categoriesEyebrow": "OUR PRODUCT RANGE",
+    "categoriesTitle": "Five Categories Crafted for Dining & Serving",
+    "categoriesSubtitle": "Trusted banana leaf supplier in Theni for everyday dining, catering, weddings, and hotels. Contact us for pricing and bulk orders.",
+    "viewAllProducts": "View All Products",
+    "sizesAvailable": "Sizes",
+    "exploreCategory": "View Details & Sizes",
+    "whyEyebrow": "WHY CHOOSE US",
+    "whyTitle": "Natural Quality from Farm to Home",
+    "whySubtitle": "Every banana leaf plate, meals leaf, and Single Side Banana Leaf reflects our core commitments.",
+    "claims": [
+      {
+        "key": "natural",
+        "title": "100% Natural",
+        "description": "Made from real banana leaves with natural leaf texture and strength."
+      },
+      {
+        "key": "eco",
+        "title": "Eco-friendly",
+        "description": "Plant-based dining ware suited for everyday meals and large gatherings."
+      },
+      {
+        "key": "chemicalFree",
+        "title": "Chemical Free",
+        "description": "Clean banana leaf plates, meals leaf, and Single Side Banana Leaf free from harsh chemicals."
+      },
+      {
+        "key": "sustainable",
+        "title": "Sustainable",
+        "description": "A responsible choice for serving banana leaves for catering and hotels, weddings, and homes."
+      }
+    ],
+    "bulkEyebrow": "BANANA LEAF WHOLESALE & BULK ORDERS",
+    "bulkTitle": "Supplying Weddings, Functions & Hotels",
+    "bulkDescription": "Bulk banana leaf wholesale orders are available for weddings, functions, catering services, and hotels across Theni District and Tamil Nadu. Contact us directly for bulk quantities and pricing.",
+    "bulkFeatures": [
+      "Contact for bulk orders",
+      "All 5 categories & 16 size options",
+      "Direct WhatsApp coordination"
+    ],
+    "bulkBtn": "Request Wholesale Quote",
+    "bulkWhatsappBtn": "Enquire on WhatsApp",
+    "contactStripTitle": "Ready to Place an Order or Enquire?",
+    "contactStripSubtitle": "Reach us on WhatsApp or visit us during working hours.",
+    "hoursLabel": "Working Hours",
+    "locationLabel": "Location",
+    "phoneLabel": "Order / WhatsApp",
+    "viewContactBtn": "Contact & Map"
+  },
+  "products": {
+    "eyebrow": "PRODUCT CATALOGUE",
+    "title": "Banana Leaf Plates, Meals Leaf & Single Side Banana Leaf",
+    "subtitle": "Select a category, choose your required size and Estimated Quantity, and add items to your WhatsApp enquiry cart.",
+    "filterAll": "All Categories",
+    "selectSize": "Select Size",
+    "quantity": "Estimated Quantity",
+    "unitSingular": "unit",
+    "unitPlural": "units",
+    "priceLabel": "Price",
+    "contactForPrice": "Contact for price",
+    "addToCart": "Add to Cart",
+    "addedToCart": "Added to Cart",
+    "enquireWhatsapp": "Enquire on WhatsApp",
+    "goToCart": "View Cart",
+    "viewCategoryPage": "Category Page",
+    "allRoundSizesLabel": "Available in 5\", 6\", 7\", 8\", 9\", 10\", 11\", 12\", and 13\"",
+    "plusNote": "\"+\" indicates this size or larger.",
+    "bulkBadge": "Contact for bulk orders",
+    "bulkNoticeTitle": "Need Bulk Quantities for Catering or Hotels?",
+    "bulkNoticeText": "Banana leaf wholesale and bulk orders are available for weddings, functions, and hotels.",
+    "bulkNoticeBtn": "Go to Wholesale",
+    "seoIntroTitle": "Banana Leaf Plates, Meals Leaf & Single Side Banana Leaf in Theni",
+    "seoIntroBody": "Whether you need 5\" to 13\" Round Banana Leaf Plates for snacks and tiffin, 10\" Square or 17x11\" Rectangle plates for events, traditional 20\" Meals Leaf for feasts, or trimmed Single Side Banana Leaf for daily hotel service, we supply fresh, chemical-free options directly from Jakkampatty, Theni District."
+  },
+  "cart": {
+    "eyebrow": "ORDER CART",
+    "title": "Your Selected Items",
+    "subtitle": "Review your items, fill in your contact details, and send your order directly on WhatsApp.",
+    "emptyTitle": "Your cart is currently empty",
+    "emptySubtitle": "Browse our banana leaf plates, meals leaf, and Single Side Banana Leaf to build your WhatsApp order.",
+    "browseProducts": "Browse Products",
+    "sizeLabel": "Size",
+    "bulkLabel": "Contact for bulk orders",
+    "priceLabel": "Contact for price",
+    "remove": "Remove",
+    "clearCart": "Clear Cart",
+    "itemCountLabel": "Estimated Quantity",
+    "detailsTitle": "Customer & Delivery Details",
+    "detailsSubtitle": "Your details are formatted into a WhatsApp message — no account or payment is needed here.",
+    "nameLabel": "Full Name *",
+    "namePlaceholder": "Enter your name",
+    "mobileLabel": "Mobile Number *",
+    "mobilePlaceholder": "10-digit mobile number",
+    "addressLabel": "Delivery Address *",
+    "addressPlaceholder": "House / Street, Area, Town / District",
+    "notesLabel": "Notes (Optional)",
+    "notesPlaceholder": "Event date, preferred delivery time, or bulk requirement notes",
+    "orderWhatsappBtn": "Order on WhatsApp",
+    "validationError": "Please enter your name, mobile number, and delivery address before opening WhatsApp.",
+    "whatsappHelper": "Clicking \"Order on WhatsApp\" opens WhatsApp with your formatted item list and details. Pricing and availability will be confirmed directly on WhatsApp.",
+    "whatsappHeader": "Hello Farm to Home Enterprises, I would like to place an order / price enquiry:",
+    "continueShopping": "Add More Items"
+  },
+  "wholesale": {
+    "eyebrow": "BANANA LEAF WHOLESALE & BULK SUPPLY",
+    "title": "Bulk Orders for Hotels, Catering, Weddings & Functions",
+    "subtitle": "Consistent supply of Natural, Eco-friendly, Chemical free, and Sustainable banana leaf plates, meals leaf, and Single Side Banana Leaf — contact us for bulk orders.",
+    "useCasesTitle": "Banana Leaves for Catering, Hotels & Events",
+    "useCases": [
+      {
+        "title": "Hotels & Restaurants",
+        "description": "Reliable daily supply of 20\" meals leaf, Single Side Banana Leaf, and banana leaf plates."
+      },
+      {
+        "title": "Catering Services",
+        "description": "Round (5\" to 13\"), square (10\"), and rectangle (17x11\") banana leaf plates suited for buffets and food serving."
+      },
+      {
+        "title": "Weddings & Receptions",
+        "description": "Traditional 20\" meals leaf and natural serving plates for grand wedding feasts."
+      },
+      {
+        "title": "Functions & Events",
+        "description": "Bulk quantities arranged for family functions, temple feasts, and community gatherings."
+      }
+    ],
+    "formTitle": "Send Wholesale Enquiry to WhatsApp",
+    "formSubtitle": "Share your requirement below and send it directly to our WhatsApp order desk.",
+    "nameLabel": "Name / Business Name *",
+    "namePlaceholder": "Your name or hotel / catering name",
+    "businessTypeLabel": "Occasion / Business Type *",
+    "businessTypes": [
+      "Hotel / Restaurant",
+      "Catering Service",
+      "Wedding",
+      "Function / Event",
+      "Other Bulk Order"
+    ],
+    "mobileLabel": "Mobile Number *",
+    "mobilePlaceholder": "Your WhatsApp or phone number",
+    "categoryLabel": "Product Categories Needed",
+    "packsLabel": "Estimated Quantity",
+    "packsPlaceholder": "Enter estimated quantity needed",
+    "locationLabel": "Delivery Location / District",
+    "locationPlaceholder": "Town / City / District",
+    "notesLabel": "Sizes & Additional Notes",
+    "notesPlaceholder": "Mention required sizes (e.g. 20\" Meals Leaf, 10\" Round, Single Side Banana Leaf) or event date",
+    "submitBtn": "Send Wholesale Enquiry on WhatsApp",
+    "validationError": "Please enter your name and mobile number.",
+    "whatsappHelper": "Opens WhatsApp directly with your formatted bulk enquiry.",
+    "whatsappHeader": "Hello Farm to Home Enterprises, I have a Wholesale / Bulk Order enquiry:"
+  },
+  "about": {
+    "eyebrow": "ABOUT US",
+    "title": "Farm to Home Enterprises",
+    "tagline": "Fresh from the Farm",
+    "intro": "Based in Theni District, Tamil Nadu, Farm to Home Enterprises is a dedicated banana leaf supplier in Theni providing Premium Banana Leaf Plates, Meals Leaf, and Single Side Banana Leaf for everyday dining as well as weddings, functions, catering, and hotels.",
+    "pillarsTitle": "Our Core Commitments",
+    "pillarsSubtitle": "As featured on our product catalogue, every product stands for:",
+    "rangeTitle": "What We Offer",
+    "rangeSubtitle": "Five dedicated product categories with bulk orders available for weddings, functions, and hotels.",
+    "visitTitle": "Visit or Contact Us",
+    "addressLabel": "Address",
+    "hoursLabel": "Working Hours",
+    "phoneLabel": "Phone / WhatsApp",
+    "exploreProducts": "Explore Products",
+    "contactUs": "Contact Us"
+  },
+  "gallery": {
+    "eyebrow": "GALLERY",
+    "title": "Product & Catalogue Showcase",
+    "subtitle": "Explore our Round (5\" to 13\"), Square (10\"), and Rectangle (17x11\") banana leaf plates, 20\" meals leaf, Single Side Banana Leaf, and official product catalogue.",
+    "viewLarger": "View larger",
+    "closeModal": "Close preview",
+    "ctaTitle": "Interested in Any of These Products?",
+    "ctaBtn": "Shop Products"
+  },
+  "contact": {
+    "eyebrow": "CONTACT US",
+    "title": "Get in Touch with Farm to Home Enterprises",
+    "subtitle": "Order via WhatsApp, call during working hours, or visit us at Jakkampatty, Aundipatty, Theni District.",
+    "addressTitle": "Business Address",
+    "hoursTitle": "Working Hours",
+    "phoneTitle": "Phone & Order Desk",
+    "whatsappTitle": "WhatsApp Orders",
+    "whatsappDesc": "Quick ordering, price enquiries, and banana leaf wholesale quotes on WhatsApp.",
+    "chatWhatsappBtn": "Chat on WhatsApp",
+    "callNowBtn": "Call 7639443344",
+    "openMapsBtn": "Open in Google Maps",
+    "bulkCardTitle": "Bulk Orders Available",
+    "bulkCardDesc": "Supplying banana leaves for catering, weddings, functions, and hotels. Contact for bulk orders.",
+    "bulkCardBtn": "Wholesale Enquiry"
+  },
+  "footer": {
+    "brandDesc": "Premium Banana Leaf Plates, Meals Leaf & Single Side Banana Leaf — Fresh from the Farm.",
+    "quickLinks": "Quick Links",
+    "categories": "Product Categories",
+    "contactInfo": "Contact",
+    "claimsBar": "100% NATURAL   •   ECO-FRIENDLY   •   CHEMICAL FREE   •   SUSTAINABLE",
+    "rights": "Farm to Home Enterprises. Theni District, Tamil Nadu."
+  },
+  "floating": {
+    "whatsappTooltip": "Order on WhatsApp"
+  }
+}

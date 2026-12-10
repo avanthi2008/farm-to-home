@@ -1,0 +1,4 @@
+- Use BUSINESS_DATA.md as the only source of business facts. Never invent prices, reviews, certifications or history.
+- Keep it simple: no database, no login, no admin dashboard.
+- Mobile-first, pamphlet style (forest green, cream, gold accents, serif headings).
+- Run npm run build and fix errors before finishing any task.
