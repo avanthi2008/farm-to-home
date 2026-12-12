@@ -13,12 +13,12 @@
   - JSON-LD: `Organization` + `LocalBusiness` (name, PostalAddress, telephone, openingHours, hasMap) rendered site-wide in `[locale]/layout.tsx`; `Product` + `ItemList` on products index and each category page; `BreadcrumbList` via the `Breadcrumbs` component on every subpage. No prices or pack sizes in any schema — only data present in `BUSINESS_DATA.txt`.
   - Breadcrumbs, semantic HTML (`header`/`main`/`footer`/`nav`, ARIA labels), descriptive localized alt text on all images, and internal links (nav, footer category list, related-category cards, CTAs).
   - Natural keyword coverage confirmed in `en.json`/`ta.json`: "banana leaf supplier in Theni", "banana leaf wholesale", "banana leaves for catering and hotels", "single side banana leaf", "banana leaf plates", "meals leaf", and Tamil terms (தேனி வாழை இலை விற்பனை, மொத்த வாழை இலை விற்பனை, கேட்டரிங் வாழை இலை, ஒற்றை பக்க வாழை இலை) — no stuffing.
-  - Single site address: `siteConfig.siteUrl` in `src/config/site.ts` (placeholder until the Vercel URL is known; `NEXT_PUBLIC_SITE_URL` overrides).
+  - Single site address: `siteConfig.siteUrl` in `src/config/site.ts` = `https://farm-to-home-six.vercel.app` (`NEXT_PUBLIC_SITE_URL` overrides).
   - Compressed `.webp` assets and bundled `@fontsource` fonts.
 - **Deploy prep**:
   - `npm run build` (Next.js 16.5.1) completed with no errors or warnings (29 static pages).
   - `.gitignore` excludes `node_modules/`, `.next/`, and every `.env*` file.
-  - Public site address is the single `siteUrl` in `src/config/site.ts` (placeholder `https://your-site.vercel.app` until the real Vercel address is known; `NEXT_PUBLIC_SITE_URL` overrides).
+  - Public site address is the single `siteUrl` in `src/config/site.ts` = `https://farm-to-home-six.vercel.app` (`NEXT_PUBLIC_SITE_URL` overrides).
 - **Verification pass (this session)**:
   - Fixed all `src/data/products.ts` image paths from `.png` to `.webp` to match the actual files in `public/images/products/` (previously every product/category/gallery image 404'd; `/images/source/pamphlet.png` kept as `.png` since that file exists).
   - Address normalized to `Rajlakshmi Complex, Theni Main Road, Jakkampatty, Aunipatty, Theni District, Tamil Nadu` and hours `9:00 AM to 6:00 PM` in `src/config/site.ts` (`address`, `addressLocality`, `googleMapsUrl`, `workingHours`, `openingHoursSchema`) and `src/i18n/en.json` (`aboutDescription`, `contactDescription`, `contact.subtitle`). Contact page, Footer, home contact strip, About page, and WhatsApp config all read from `siteConfig`.
@@ -47,6 +47,14 @@
 - Homepage has no gallery preview (it never used `GALLERY_ITEMS`); sitemap and JSON-LD contain no gallery image references, so nothing else needed changes.
 - `npm run build` (Next.js 16.5.1) completed with no errors (29 static pages).
 
+## Live URL set (this session)
+- `siteConfig.siteUrl` in `src/config/site.ts` updated from the `https://your-site.vercel.app` placeholder to `https://farm-to-home-six.vercel.app`.
+- All SEO surfaces read this single value — no other code changes needed:
+  - Canonical URLs + `hreflang` (`en`, `ta`, `x-default`) + Open Graph/Twitter `url` via `buildPageMetadata` (`src/lib/seo.ts`) and `metadataBase` in `src/app/layout.tsx`.
+  - `src/app/sitemap.xml` (`sitemap.ts` → `getAbsoluteUrl`) and `src/app/robots.ts` (sitemap line) confirmed in build output: both emit `https://farm-to-home-six.vercel.app` URLs.
+  - JSON-LD `Organization`/`LocalBusiness`/`Product`/`BreadcrumbList` in `src/components/JsonLd.tsx` use `siteConfig.siteUrl` / `getAbsoluteUrl`.
+- `npm run build` (Next.js 16.5.1) completed with no errors or warnings (29 static pages).
+
 ## TODOs
 1. **Replace Temporary Placeholder Product Images**:
    - `public/images/products/round-plate-5.webp`, `round-plate-6.webp`, `round-plate-7.webp` (new `5"`, `6"`, `7"` round plates) and `round-plate.webp`, `square-plate.webp`, `rectangle-plate.webp`, `meals-leaf.webp`, and `single-side-banana-leaf-*.webp` are currently cropped from `public/images/source/pamphlet.png` (deleted; recover from git history if needed). `single-side-banana-leaf-lineup.webp` was removed from `public/` when the gallery was reduced to the catalogue only.
@@ -56,5 +64,4 @@
      - `"ஒற்றை பக்க வாழை இலை"` (*Single Side Banana Leaf*)
      - `"மதிப்பிடப்பட்ட அளவு"` (*Estimated Quantity*)
      - `"மொத்த ஆர்டர்களுக்கு தொடர்பு கொள்ளவும்"` (*Contact for bulk orders*)
-3. **Production Domain Configuration**:
-   - After Vercel shows the live address, replace the placeholder `siteUrl` in `src/config/site.ts` (or set `NEXT_PUBLIC_SITE_URL` to that same address) so canonical URLs, `hreflang`, `sitemap.xml`, `robots.txt`, and JSON-LD point to the live domain.
+3. **Production Domain Configuration**: ~~Done~~ — `siteUrl` now points to `https://farm-to-home-six.vercel.app`; canonical, `hreflang`, OG, sitemap, robots, and JSON-LD all emit the live URL.

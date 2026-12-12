@@ -1,7 +1,7 @@
 export const siteConfig = {
   // The only site address. Replace this placeholder with your Vercel URL.
   // If NEXT_PUBLIC_SITE_URL is set, that value is used instead.
-  siteUrl: process.env.NEXT_PUBLIC_SITE_URL || "https://your-site.vercel.app",
+  siteUrl: process.env.NEXT_PUBLIC_SITE_URL || "https://farm-to-home-six.vercel.app",
   businessName: "Farm to Home Enterprises",
   tagline: "Fresh from the Farm",
   description: "Premium Banana Leaf Plates, Meals Leaf & Single Side Banana Leaf",
