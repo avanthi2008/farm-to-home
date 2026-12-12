@@ -10,10 +10,10 @@ export const siteConfig = {
   displayPhone: "7639443344",
   telHref: "tel:+917639443344",
   address:
-    "Rajlakshmi Complex, Theni Main Road, Jakkampatty, Aundipatty, Theni District, Tamil Nadu",
+    "Rajlakshmi Complex, Theni Main Road, Jakkampatty, Aunipatty, Theni District, Tamil Nadu",
   addressParts: {
     streetAddress: "Rajlakshmi Complex, Theni Main Road, Jakkampatty",
-    addressLocality: "Aundipatty",
+    addressLocality: "Aunipatty",
     addressRegion: "Tamil Nadu",
     addressSubregion: "Theni District",
     addressCountry: "IN",
@@ -24,7 +24,7 @@ export const siteConfig = {
   googleMapsUrl:
     "https://www.google.com/maps/search/?api=1&query=" +
     encodeURIComponent(
-      "Rajlakshmi Complex, Theni Main Road, Jakkampatty, Aundipatty, Theni District, Tamil Nadu"
+      "Rajlakshmi Complex, Theni Main Road, Jakkampatty, Aunipatty, Theni District, Tamil Nadu"
     ),
 } as const;
 

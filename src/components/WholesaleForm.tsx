@@ -91,7 +91,7 @@ export function WholesaleForm({ locale, dict }: WholesaleFormProps) {
             value={name}
             onChange={(e) => setName(e.target.value)}
             placeholder={dict.wholesale.namePlaceholder}
-            className="mt-1.5 w-full rounded-xl border border-leaf-border bg-white px-3.5 py-2.5 text-sm text-ink focus:border-forest focus:outline-none"
+            className="mt-1.5 w-full rounded-xl border border-leaf-border bg-white px-3.5 py-2.5 text-sm text-ink focus:border-forest"
           />
         </div>
 
@@ -106,7 +106,7 @@ export function WholesaleForm({ locale, dict }: WholesaleFormProps) {
             id="ws-type"
             value={businessType}
             onChange={(e) => setBusinessType(e.target.value)}
-            className="mt-1.5 w-full rounded-xl border border-leaf-border bg-white px-3.5 py-2.5 text-sm text-ink focus:border-forest focus:outline-none"
+            className="mt-1.5 w-full rounded-xl border border-leaf-border bg-white px-3.5 py-2.5 text-sm text-ink focus:border-forest"
           >
             {dict.wholesale.businessTypes.map((t) => (
               <option key={t} value={t}>
@@ -130,7 +130,7 @@ export function WholesaleForm({ locale, dict }: WholesaleFormProps) {
             value={mobile}
             onChange={(e) => setMobile(e.target.value)}
             placeholder={dict.wholesale.mobilePlaceholder}
-            className="mt-1.5 w-full rounded-xl border border-leaf-border bg-white px-3.5 py-2.5 text-sm text-ink focus:border-forest focus:outline-none"
+            className="mt-1.5 w-full rounded-xl border border-leaf-border bg-white px-3.5 py-2.5 text-sm text-ink focus:border-forest"
           />
         </div>
 
@@ -147,7 +147,7 @@ export function WholesaleForm({ locale, dict }: WholesaleFormProps) {
             value={packs}
             onChange={(e) => setPacks(e.target.value)}
             placeholder={dict.wholesale.packsPlaceholder}
-            className="mt-1.5 w-full rounded-xl border border-leaf-border bg-white px-3.5 py-2.5 text-sm text-ink focus:border-forest focus:outline-none"
+            className="mt-1.5 w-full rounded-xl border border-leaf-border bg-white px-3.5 py-2.5 text-sm text-ink focus:border-forest"
           />
         </div>
 
@@ -164,7 +164,7 @@ export function WholesaleForm({ locale, dict }: WholesaleFormProps) {
             value={location}
             onChange={(e) => setLocation(e.target.value)}
             placeholder={dict.wholesale.locationPlaceholder}
-            className="mt-1.5 w-full rounded-xl border border-leaf-border bg-white px-3.5 py-2.5 text-sm text-ink focus:border-forest focus:outline-none"
+            className="mt-1.5 w-full rounded-xl border border-leaf-border bg-white px-3.5 py-2.5 text-sm text-ink focus:border-forest"
           />
         </div>
 
@@ -208,7 +208,7 @@ export function WholesaleForm({ locale, dict }: WholesaleFormProps) {
             value={notes}
             onChange={(e) => setNotes(e.target.value)}
             placeholder={dict.wholesale.notesPlaceholder}
-            className="mt-1.5 w-full rounded-xl border border-leaf-border bg-white px-3.5 py-2.5 text-sm text-ink focus:border-forest focus:outline-none"
+            className="mt-1.5 w-full rounded-xl border border-leaf-border bg-white px-3.5 py-2.5 text-sm text-ink focus:border-forest"
           />
         </div>
       </div>

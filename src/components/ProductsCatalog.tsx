@@ -110,6 +110,7 @@ export function ProductCard({
                   key={sz.label}
                   type="button"
                   onClick={() => setSelectedSize(sz.label)}
+                  aria-pressed={selected}
                   className={`rounded-full border px-3 py-1.5 text-xs font-semibold transition-all cursor-pointer ${
                     selected
                       ? "border-forest bg-forest text-cream shadow-sm"
@@ -151,7 +152,7 @@ export function ProductCard({
                 type="button"
                 onClick={() => setQuantity((q) => Math.max(1, q - 1))}
                 className="p-2.5 text-forest hover:text-forest-mid cursor-pointer"
-                aria-label="Decrease quantity"
+                aria-label={dict.products.qtyDecrease}
               >
                 <Minus className="h-4 w-4" />
               </button>
@@ -165,13 +166,13 @@ export function ProductCard({
                   setQuantity(Number.isFinite(val) && val > 0 ? val : 1);
                 }}
                 aria-label={dict.products.quantity}
-                className="w-14 bg-transparent text-center text-sm font-bold text-forest focus:outline-none"
+                className="w-14 bg-transparent text-center text-sm font-bold text-forest"
               />
               <button
                 type="button"
                 onClick={() => setQuantity((q) => Math.min(9999, q + 1))}
                 className="p-2.5 text-forest hover:text-forest-mid cursor-pointer"
-                aria-label="Increase quantity"
+                aria-label={dict.products.qtyIncrease}
               >
                 <Plus className="h-4 w-4" />
               </button>
@@ -276,7 +277,7 @@ export function ProductsCatalog({ locale, dict }: ProductsCatalogProps) {
       {/* Category Filter */}
       <div
         className="mt-8 flex flex-wrap items-center justify-center gap-2"
-        role="tablist"
+        role="group"
         aria-label="Product category filter"
       >
         <button

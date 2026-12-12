@@ -1,6 +1,6 @@
 "use client";
 
-import React, { useState } from "react";
+import React, { useEffect, useRef, useState } from "react";
 import Image from "next/image";
 import { Maximize2, X } from "lucide-react";
 import { GALLERY_ITEMS, type Locale } from "@/data/products";
@@ -14,16 +14,27 @@ interface GalleryGridProps {
 export function GalleryGrid({ locale, dict }: GalleryGridProps) {
   const [selectedId, setSelectedId] = useState<string | null>(null);
   const activeItem = GALLERY_ITEMS.find((item) => item.id === selectedId);
+  const closeButtonRef = useRef<HTMLButtonElement>(null);
+
+  useEffect(() => {
+    if (!activeItem) return;
+    closeButtonRef.current?.focus();
+    const onKeyDown = (e: KeyboardEvent) => {
+      if (e.key === "Escape") setSelectedId(null);
+    };
+    window.addEventListener("keydown", onKeyDown);
+    return () => window.removeEventListener("keydown", onKeyDown);
+  }, [activeItem]);
 
   return (
     <>
-      <div className="mt-10 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+      <div className="mt-10 flex justify-center">
         {GALLERY_ITEMS.map((item) => (
           <button
             key={item.id}
             type="button"
             onClick={() => setSelectedId(item.id)}
-            className="pamphlet-card group flex flex-col overflow-hidden rounded-3xl p-4 text-left cursor-pointer"
+            className="pamphlet-card group flex w-full max-w-md flex-col overflow-hidden rounded-3xl p-4 text-left cursor-pointer"
           >
             <div className="relative flex h-60 w-full items-center justify-center overflow-hidden rounded-2xl bg-cream-soft/80 p-3">
               <Image
@@ -40,12 +51,12 @@ export function GalleryGrid({ locale, dict }: GalleryGridProps) {
             </div>
 
             <div className="mt-4 px-1">
-              <h2 className="font-serif text-lg font-bold text-forest">
+              <span className="block font-serif text-lg font-bold text-forest">
                 {item.title[locale]}
-              </h2>
-              <p className="mt-1 text-sm text-ink-muted">
+              </span>
+              <span className="mt-1 block text-sm text-ink-muted">
                 {item.caption[locale]}
-              </p>
+              </span>
             </div>
           </button>
         ))}
@@ -73,6 +84,7 @@ export function GalleryGrid({ locale, dict }: GalleryGridProps) {
                 </p>
               </div>
               <button
+                ref={closeButtonRef}
                 type="button"
                 onClick={() => setSelectedId(null)}
                 className="rounded-full bg-cream-soft p-2 text-forest hover:bg-forest hover:text-cream cursor-pointer"
@@ -86,8 +98,8 @@ export function GalleryGrid({ locale, dict }: GalleryGridProps) {
               <Image
                 src={activeItem.src}
                 alt={activeItem.title[locale]}
-                width={900}
-                height={1200}
+                width={950}
+                height={1344}
                 className="max-h-[70vh] w-auto object-contain"
               />
             </div>

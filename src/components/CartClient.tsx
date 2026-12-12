@@ -175,7 +175,7 @@ export function CartClient({ locale, dict }: CartClientProps) {
                         type="button"
                         onClick={() => updateQuantity(item.key, item.quantity - 1)}
                         className="p-2 text-forest hover:text-forest-mid cursor-pointer"
-                        aria-label="Decrease quantity"
+                        aria-label={dict.products.qtyDecrease}
                       >
                         <Minus className="h-3.5 w-3.5" />
                       </button>
@@ -186,7 +186,7 @@ export function CartClient({ locale, dict }: CartClientProps) {
                         type="button"
                         onClick={() => updateQuantity(item.key, item.quantity + 1)}
                         className="p-2 text-forest hover:text-forest-mid cursor-pointer"
-                        aria-label="Increase quantity"
+                        aria-label={dict.products.qtyIncrease}
                       >
                         <Plus className="h-3.5 w-3.5" />
                       </button>
@@ -235,7 +235,7 @@ export function CartClient({ locale, dict }: CartClientProps) {
                     value={name}
                     onChange={(e) => setName(e.target.value)}
                     placeholder={dict.cart.namePlaceholder}
-                    className="mt-1.5 w-full rounded-xl border border-leaf-border bg-white px-3.5 py-2.5 text-sm text-ink focus:border-forest focus:outline-none"
+                    className="mt-1.5 w-full rounded-xl border border-leaf-border bg-white px-3.5 py-2.5 text-sm text-ink focus:border-forest"
                   />
                 </div>
 
@@ -253,7 +253,7 @@ export function CartClient({ locale, dict }: CartClientProps) {
                     value={mobile}
                     onChange={(e) => setMobile(e.target.value)}
                     placeholder={dict.cart.mobilePlaceholder}
-                    className="mt-1.5 w-full rounded-xl border border-leaf-border bg-white px-3.5 py-2.5 text-sm text-ink focus:border-forest focus:outline-none"
+                    className="mt-1.5 w-full rounded-xl border border-leaf-border bg-white px-3.5 py-2.5 text-sm text-ink focus:border-forest"
                   />
                 </div>
 
@@ -271,7 +271,7 @@ export function CartClient({ locale, dict }: CartClientProps) {
                     value={address}
                     onChange={(e) => setAddress(e.target.value)}
                     placeholder={dict.cart.addressPlaceholder}
-                    className="mt-1.5 w-full rounded-xl border border-leaf-border bg-white px-3.5 py-2.5 text-sm text-ink focus:border-forest focus:outline-none"
+                    className="mt-1.5 w-full rounded-xl border border-leaf-border bg-white px-3.5 py-2.5 text-sm text-ink focus:border-forest"
                   />
                 </div>
 
@@ -288,7 +288,7 @@ export function CartClient({ locale, dict }: CartClientProps) {
                     value={notes}
                     onChange={(e) => setNotes(e.target.value)}
                     placeholder={dict.cart.notesPlaceholder}
-                    className="mt-1.5 w-full rounded-xl border border-leaf-border bg-white px-3.5 py-2.5 text-sm text-ink focus:border-forest focus:outline-none"
+                    className="mt-1.5 w-full rounded-xl border border-leaf-border bg-white px-3.5 py-2.5 text-sm text-ink focus:border-forest"
                   />
                 </div>
               </div>

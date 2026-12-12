@@ -21,7 +21,7 @@ export async function generateMetadata({
     path: "/gallery",
     title: dict.meta.galleryTitle,
     description: dict.meta.galleryDescription,
-    image: "/images/products/single-side-banana-leaf-lineup.webp",
+    image: "/images/gallery/pamphlet-catalogue.webp",
   });
 }
 

@@ -61,7 +61,7 @@ export const PRODUCTS: ProductCategory[] = [
       // TODO: REVIEW_TAMIL — Verify Tamil bulk note
       ta: "மொத்த ஆர்டர்களுக்கு தொடர்பு கொள்ளவும்",
     },
-    image: "/images/products/round-plate.png",
+    image: "/images/products/round-plate.webp",
     sizes: [
       {
         label: '5"',
@@ -72,7 +72,7 @@ export const PRODUCTS: ProductCategory[] = [
         },
         price: null,
         // Temporary placeholder cropped from pamphlet.png (see PROGRESS.md)
-        image: "/images/products/round-plate-5.png",
+        image: "/images/products/round-plate-5.webp",
       },
       {
         label: '6"',
@@ -83,7 +83,7 @@ export const PRODUCTS: ProductCategory[] = [
         },
         price: null,
         // Temporary placeholder cropped from pamphlet.png (see PROGRESS.md)
-        image: "/images/products/round-plate-6.png",
+        image: "/images/products/round-plate-6.webp",
       },
       {
         label: '7"',
@@ -94,7 +94,7 @@ export const PRODUCTS: ProductCategory[] = [
         },
         price: null,
         // Temporary placeholder cropped from pamphlet.png (see PROGRESS.md)
-        image: "/images/products/round-plate-7.png",
+        image: "/images/products/round-plate-7.webp",
       },
       {
         label: '8"',
@@ -170,7 +170,7 @@ export const PRODUCTS: ProductCategory[] = [
       // TODO: REVIEW_TAMIL — Verify Tamil bulk note
       ta: "மொத்த ஆர்டர்களுக்கு தொடர்பு கொள்ளவும்",
     },
-    image: "/images/products/square-plate.png",
+    image: "/images/products/square-plate.webp",
     sizes: [
       {
         label: '10"',
@@ -201,7 +201,7 @@ export const PRODUCTS: ProductCategory[] = [
       // TODO: REVIEW_TAMIL — Verify Tamil bulk note
       ta: "மொத்த ஆர்டர்களுக்கு தொடர்பு கொள்ளவும்",
     },
-    image: "/images/products/rectangle-plate.png",
+    image: "/images/products/rectangle-plate.webp",
     sizes: [
       {
         label: '17x11"',
@@ -232,7 +232,7 @@ export const PRODUCTS: ProductCategory[] = [
       // TODO: REVIEW_TAMIL — Verify Tamil bulk note
       ta: "மொத்த ஆர்டர்களுக்கு தொடர்பு கொள்ளவும்",
     },
-    image: "/images/products/meals-leaf.png",
+    image: "/images/products/meals-leaf.webp",
     sizes: [
       {
         label: '20"',
@@ -268,7 +268,7 @@ export const PRODUCTS: ProductCategory[] = [
       // TODO: REVIEW_TAMIL — Verify Tamil size note
       ta: '"+" என்பது குறிப்பிட்ட அளவு அல்லது அதற்கு மேல் என்பதைக் குறிக்கும்',
     },
-    image: "/images/products/single-side-banana-leaf-20x13.png",
+    image: "/images/products/single-side-banana-leaf-20x13.webp",
     sizes: [
       {
         label: '20"x13"+',
@@ -278,7 +278,7 @@ export const PRODUCTS: ProductCategory[] = [
           ta: '20"x13"+ ஒற்றை பக்க வாழை இலை',
         },
         price: null,
-        image: "/images/products/single-side-banana-leaf-20x13.png",
+        image: "/images/products/single-side-banana-leaf-20x13.webp",
       },
       {
         label: '18"x11"+',
@@ -288,7 +288,7 @@ export const PRODUCTS: ProductCategory[] = [
           ta: '18"x11"+ ஒற்றை பக்க வாழை இலை',
         },
         price: null,
-        image: "/images/products/single-side-banana-leaf-18x11.png",
+        image: "/images/products/single-side-banana-leaf-18x11.webp",
       },
       {
         label: '16"x9"+',
@@ -298,7 +298,7 @@ export const PRODUCTS: ProductCategory[] = [
           ta: '16"x9"+ ஒற்றை பக்க வாழை இலை',
         },
         price: null,
-        image: "/images/products/single-side-banana-leaf-16x9.png",
+        image: "/images/products/single-side-banana-leaf-16x9.webp",
       },
       {
         label: '14"x8"+',
@@ -308,7 +308,7 @@ export const PRODUCTS: ProductCategory[] = [
           ta: '14"x8"+ ஒற்றை பக்க வாழை இலை',
         },
         price: null,
-        image: "/images/products/single-side-banana-leaf-14x8.png",
+        image: "/images/products/single-side-banana-leaf-14x8.webp",
       },
     ],
   },
@@ -333,7 +333,7 @@ export const GALLERY_ITEMS: Array<{
 }> = [
   {
     id: "pamphlet-full",
-    src: "/images/source/pamphlet.png",
+    src: "/images/gallery/pamphlet-catalogue.webp",
     title: {
       en: "Farm to Home Enterprises Product Catalogue",
       // TODO: REVIEW_TAMIL — Verify Tamil gallery title
@@ -343,76 +343,6 @@ export const GALLERY_ITEMS: Array<{
       en: "Complete range of banana leaf plates, meals leaf, and Single Side Banana Leaf.",
       // TODO: REVIEW_TAMIL — Verify Tamil gallery caption
       ta: "வாழை இலைத் தட்டுகள், சாப்பாட்டு இலை மற்றும் ஒற்றை பக்க வாழை இலையின் முழு விவரம்.",
-    },
-  },
-  {
-    id: "round-lineup",
-    src: "/images/products/round-plates-lineup.png",
-    title: {
-      en: 'Round Banana Leaf Plates (5", 6", 7", 8", 9", 10", 11", 12", 13")',
-      // TODO: REVIEW_TAMIL — Verify Tamil gallery title
-      ta: 'வட்ட வாழை இலைத் தட்டுகள் (5", 6", 7", 8", 9", 10", 11", 12", 13")',
-    },
-    caption: {
-      en: 'All nine circle sizes from 5" to 13" crafted for snacks, tiffin, and dining.',
-      // TODO: REVIEW_TAMIL — Verify Tamil gallery caption
-      ta: 'சிற்றுண்டி முதல் விருந்து வரை 5" முதல் 13" வரை 9 வட்ட அளவுகளில்.',
-    },
-  },
-  {
-    id: "square-plate",
-    src: "/images/products/square-plate.png",
-    title: {
-      en: 'Square Banana Leaf Plate (10")',
-      // TODO: REVIEW_TAMIL — Verify Tamil gallery title
-      ta: 'சதுர வாழை இலைத் தட்டு (10")',
-    },
-    caption: {
-      en: '10-inch square banana leaf plate — contact for bulk orders.',
-      // TODO: REVIEW_TAMIL — Verify Tamil gallery caption
-      ta: '10" சதுர வாழை இலைத் தட்டு — மொத்த ஆர்டர்களுக்கு தொடர்பு கொள்ளவும்.',
-    },
-  },
-  {
-    id: "rectangle-plate",
-    src: "/images/products/rectangle-plate.png",
-    title: {
-      en: 'Rectangle Banana Leaf Plate (17x11")',
-      // TODO: REVIEW_TAMIL — Verify Tamil gallery title
-      ta: 'செவ்வக வாழை இலைத் தட்டு (17x11")',
-    },
-    caption: {
-      en: '17x11 inch rectangular banana leaf plate for full meal servings.',
-      // TODO: REVIEW_TAMIL — Verify Tamil gallery caption
-      ta: 'முழு சாப்பாட்டிற்கு ஏற்ற 17x11" செவ்வக வாழை இலைத் தட்டு.',
-    },
-  },
-  {
-    id: "meals-leaf",
-    src: "/images/products/meals-leaf.png",
-    title: {
-      en: 'Traditional Meals Leaf (20")',
-      // TODO: REVIEW_TAMIL — Verify Tamil gallery title
-      ta: 'சாப்பாட்டு வாழை இலை (20")',
-    },
-    caption: {
-      en: '20-inch meals leaf for weddings, functions, and hotels.',
-      // TODO: REVIEW_TAMIL — Verify Tamil gallery caption
-      ta: 'திருமணம், விசேஷங்கள் மற்றும் ஹோட்டல்களுக்கான 20" சாப்பாட்டு வாழை இலை.',
-    },
-  },
-  {
-    id: "single-side-banana-leaf",
-    src: "/images/products/single-side-banana-leaf-lineup.png",
-    title: {
-      en: "Single Side Banana Leaf (4 Sizes)",
-      // TODO: REVIEW_TAMIL — Verify Tamil gallery title
-      ta: "ஒற்றை பக்க வாழை இலை (4 அளவுகள்)",
-    },
-    caption: {
-      en: 'Single Side Banana Leaf available in 20"x13"+, 18"x11"+, 16"x9"+, and 14"x8"+.',
-      // TODO: REVIEW_TAMIL — Verify Tamil gallery caption
-      ta: '20"x13"+, 18"x11"+, 16"x9"+ மற்றும் 14"x8"+ அளவுகளில் ஒற்றை பக்க வாழை இலை.',
     },
   },
 ];

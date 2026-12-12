@@ -44,3 +44,15 @@ body {
   box-shadow: 0 14px 30px -8px rgba(27, 67, 36, 0.14);
   border-color: #bfd0ae;
 }
+
+:focus-visible {
+  outline: 2px solid var(--color-forest-mid);
+  outline-offset: 2px;
+}
+
+header :focus-visible,
+footer :focus-visible,
+.bg-forest :focus-visible,
+.bg-forest-deep :focus-visible {
+  outline-color: var(--color-gold-light);
+}
